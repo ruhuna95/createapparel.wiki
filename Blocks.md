@@ -69,7 +69,7 @@ Client settings control reflection quality, distance, and refresh rates. Lower t
 
 Arrange matching Billboard or Digital Signage Panels in one plane and direction to build a larger rectangle. Sneak-place panels to start a separate group. Posters remain individual wall displays.
 
-See [Other](Other.md) for shop links, printing, and broadcasting.
+See [Other](Other) for shop links, printing, and broadcasting.
 
 ## Town controls
 
