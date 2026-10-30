@@ -1,6 +1,6 @@
 # Getting Started
 
-[Home](Home.md)
+[Home](/)
 
 ## Requirements
 
@@ -9,7 +9,7 @@
 - Create 6.0.8 or later, below 6.1.0, with its required dependencies.
 - Create: Apparel installed on both the client and the server when playing multiplayer.
 
-JEI is optional and useful for checking crafting and processing recipes. Destroy is optional integrations; is not needed to begin. See [Other](Other.md#optional-mod-support) for their features, or [Integration](Integration.md) for modpack tag customization.
+JEI is optional and useful for checking crafting and processing recipes. Destroy is optional integrations; is not needed to begin. See [Other](https://github.com/ruhuna95/createapparel/Other#optional-mod-support) for their features, or [Integration](https://github.com/ruhuna95/createapparel/Integration) for modpack tag customization.
 
 ## Make your first T-Shirt
 
@@ -53,12 +53,12 @@ The pattern acts as a reusable recipe setting and is not consumed. Collect the f
 
 Place a Wardrobe with room for its two-block height, then right-click it. Move the T-Shirt into the Tops slot and use the preview to check your outfit.
 
-The Wardrobe also lets you change supported wearing styles and body appearance. Material, colors, and design are chosen during production. See [Garments](Garments.md).
+The Wardrobe also lets you change supported wearing styles and body appearance. Material, colors, and design are chosen during production. See [Garments](https://github.com/ruhuna95/createapparel/Garments).
 
 ## What to try next
 
-- Automate the chain with belts, funnels, and storage: [Workstations](Workstations.md).
-- Make trousers, shoes, accessories, and layered outfits: [Garments](Garments.md).
-- Arrange mannequins, racks, and mirrors: [Blocks](Blocks.md).
-- Use a Smart Phone to introduce Citizens to your town: [Citizen](Citizen.md).
-- Open a shop and advertise your clothing: [Other](Other.md).
+- Automate the chain with belts, funnels, and storage: [Workstations](https://github.com/ruhuna95/createapparel/Workstations).
+- Make trousers, shoes, accessories, and layered outfits: [Garments](https://github.com/ruhuna95/createapparel/Garments).
+- Arrange mannequins, racks, and mirrors: [Blocks](https://github.com/ruhuna95/createapparel/Blocks).
+- Use a Smart Phone to introduce Citizens to your town: [Citizen](https://github.com/ruhuna95/createapparel/Citizen).
+- Open a shop and advertise your clothing: [Other](https://github.com/ruhuna95/createapparel/Other).
