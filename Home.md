@@ -8,10 +8,10 @@ Grow textile crops, spin thread, weave and dye fabric, and sew your own clothes.
 
 | Page | What you will find |
 | --- | --- |
-| [Getting Started](Getting-Started.md) | Requirements and a walkthrough from your first cotton crop to your first outfit. |
-| [Workstations](Workstations.md) | Spinning Machines, Looms, Sewing Machines, and Silkworm Rearing Trays. |
-| [Garments](Garments.md) | Clothing types, equipment slots, colors, designs, and wearing styles. |
-| [Citizen](Citizen.md) | Creating Citizens, changing their appearance, planning routes, and managing Districts. |
+| [Getting Started](Getting-Started) | Requirements and a walkthrough from your first cotton crop to your first outfit. |
+| [Workstations](https://github.com/ruhuna95/createapparel/wiki/Workstations) | Spinning Machines, Looms, Sewing Machines, and Silkworm Rearing Trays. |
+| [Garments](https://github.com/ruhuna95/createapparel/wiki/Garments) | Clothing types, equipment slots, colors, designs, and wearing styles. |
+| [Citizen](https://github.com/ruhuna95/createapparel/wiki/Citizen) | Creating Citizens, changing their appearance, planning routes, and managing Districts. |
 | [Blocks](Blocks.md) | Wardrobes, display furniture, mirrors, shop equipment, and town controls. |
 | [Items](Items.md) | Materials, dyes, Sewing Patterns, Smart Phones, Cameras, and photos. |
 | [Other](Other.md) | Shops, advertisements, Tailors, and optional mod support including Destroy. |
