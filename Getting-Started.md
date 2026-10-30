@@ -1,6 +1,6 @@
 # Getting Started
 
-[Home](https://github.com/ruhuna95/createapparel/wiki)
+[Home](Home)
 
 ## Requirements
 
@@ -9,7 +9,7 @@
 - Create 6.0.8 or later, below 6.1.0, with its required dependencies.
 - Create: Apparel installed on both the client and the server when playing multiplayer.
 
-JEI is optional and useful for checking crafting and processing recipes. Destroy is optional integrations; is not needed to begin. See [Other](https://github.com/ruhuna95/createapparel/wiki/Other#optional-mod-support) for their features, or [Integration](https://github.com/ruhuna95/createapparel/wiki/Integration) for modpack tag customization.
+JEI is optional and useful for checking crafting and processing recipes. Destroy is optional integrations; is not needed to begin. See [Other](Other#optional-mod-support) for their features, or [Integration](Integration) for modpack tag customization.
 
 ## Make your first T-Shirt
 
@@ -57,8 +57,8 @@ The Wardrobe also lets you change supported wearing styles and body appearance. 
 
 ## What to try next
 
-- Automate the chain with belts, funnels, and storage: [Workstations](https://github.com/ruhuna95/createapparel/wiki/Workstations).
-- Make trousers, shoes, accessories, and layered outfits: [Garments](https://github.com/ruhuna95/createapparel/wiki/Garments).
-- Arrange mannequins, racks, and mirrors: [Blocks](https://github.com/ruhuna95/createapparel/wiki/Blocks).
-- Use a Smart Phone to introduce Citizens to your town: [Citizen](https://github.com/ruhuna95/createapparel/wiki/Citizen).
-- Open a shop and advertise your clothing: [Other](https://github.com/ruhuna95/createapparel/wiki/Other).
+- Automate the chain with belts, funnels, and storage: [Workstations](Workstations).
+- Make trousers, shoes, accessories, and layered outfits: [Garments](Garments).
+- Arrange mannequins, racks, and mirrors: [Blocks](Blocks).
+- Use a Smart Phone to introduce Citizens to your town: [Citizen](Citizen).
+- Open a shop and advertise your clothing: [Other](Other).
